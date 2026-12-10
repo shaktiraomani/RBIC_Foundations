@@ -14,7 +14,7 @@
 \usepackage{booktabs}
 \usepackage{bm}
 
-\journal{Physics of the Dark Universe}
+\journal{Nuclear Physics B}
 
 \begin{document}
 
@@ -34,15 +34,15 @@
             country={India}}
 
 \begin{abstract}
-We present the foundational framework of Relativistic Bose Interval Cosmology (RBIC), synthesizing Modified Measure Theory (MMT) with an ultralight Bose-Einstein Condensate (BEC) dark sector and horizon-condensate thermodynamics. Identifying the dimensionless MMT measure-to-metric ratio $\chi \equiv \Phi/\sqrt{-g}$ with the normalized condensate density $|\Psi_I|^2/\rho_0$ yields an effective Weyl-type conformal coupling and a non-singular bounce scale $\ell_{\rm bounce}$ from the quantum-torsional Raychaudhuri identity. Coupling the apparent horizon energy $\hbar H(z)$ to the condensate bath motivates a Boltzmann damping factor $\exp[-\xi_{\rm RB}(E-1)]$ that shuts off the dark energy modulation at early times while recovering flat $\Lambda$CDM identically in the limit $(\gamma_T, \xi_{\rm RB}) \to (0,0)$. We test the resulting effective Friedmann parameterization against Cosmic Chronometers, DESI DR2 BAO, Planck 2018 distance priors, SDSS DR16 $f\sigma_8$, and Pantheon+, DES-SN5YR, and Union3 supernovae. Relative to $\Lambda$CDM, full RBIC ($k=6$) achieves $\Delta\mathrm{AIC} = -4.82$ to $-8.92$ ($\Delta\mathrm{BIC} = +5.99, +4.36, -4.31$), comparable to $w_0w_a$CDM, while the calibrated one-parameter branch ($\gamma_T = 1.20\,\xi_{\rm RB}$, $k=5$) yields $\Delta\mathrm{AIC} = -6.82$ to $-10.05$ and $\Delta\mathrm{BIC} = -1.41, -3.17, -7.74$ (vs.\ $w$CDM $\Delta\mathrm{BIC} = +6.57, +6.01, +3.47$). A 4-bin KiDS-Legacy DR5 cell shear variance check places a lower bound $k_\star \gtrsim 0.35\;h\,\mathrm{Mpc}^{-1}$ ($>2.9\sigma$ for $k_\star \le 0.25\;h\,\mathrm{Mpc}^{-1}$) while remaining consistent with free-$\sigma_8$ $\Lambda$CDM ($\chi^2 = 1.12$).
+We present the foundational framework of Relativistic Bose Interval Cosmology (RBIC), synthesizing Modified Measure Theory (MMT) with an ultralight Bose-Einstein Condensate (BEC) dark sector and horizon-condensate thermodynamics. Identifying the dimensionless MMT measure-to-metric ratio $\chi \equiv \Phi/\sqrt{-g}$ with $|\Psi_I|^2/\rho_0$ yields an effective Weyl-type conformal coupling and a high-density bounce scale $\ell_{\rm bounce}$ from the quantum-torsional Raychaudhuri identity. Coupling the apparent horizon energy $\hbar H(z)$ to the condensate bath motivates a phenomenological Boltzmann damping factor $\exp[-\xi_{\rm RB}(E-1)]$ that shuts off dark energy modulation at early times while recovering flat $\Lambda$CDM identically at $(\gamma_T, \xi_{\rm RB}) = (0,0)$. Extending beyond background priors (CC, DESI DR2, SDSS $f\sigma_8$, Pantheon+, DES-SN5YR, Union3), we tabulate the exact numerical $w_{\rm eff}(a)$ profile inside \texttt{CAMB}'s Parameterized Post-Friedmann (\texttt{PPF}) module (\texttt{RBICCAMB}) and perform \texttt{Cobaya} MCMC and \texttt{bobyqa} minimization against Planck 2018 TT/TE/EE, CMB lensing, DESI DR2 BAO, and Pantheon+. Relative to $\Lambda$CDM ($\chi^2_{\min} = 2433.11$), exact $w_{\rm eff}(a)$+PPF RBIC achieves $\chi^2_{\min} = 2422.71$ ($\Delta\chi^2 = -10.40$, $2.8\sigma$ for 2 d.o.f., $\Delta\mathrm{AIC} = -6.40$, $\Delta\mathrm{BIC} = +5.07$), while strengthening to $\Delta\chi^2 = -19.56$ ($4.0\sigma$, $\Delta\mathrm{BIC} = -3.90$) with DES-SN5YR and $-15.08$ ($3.5\sigma$, $\Delta\mathrm{BIC} = -1.94$) with Union3. Joint marginalization with 4-bin KiDS-Legacy DR5 shear variance yields $k_\star > 0.556\;h\,\mathrm{Mpc}^{-1}$ (95\% CL) and $S_8^{\rm BEC} = 0.811^{+0.013}_{-0.017}$ ($\Delta\chi^2_{\rm KiDS} = -2.02$, $1.4\sigma$), restoring consistency with KiDS-Legacy DR5 ($0.815 \pm 0.018$).
 \end{abstract}
 
 %% Research highlights (each <= 85 chars)
 \begin{highlights}
 \item Unifies MMT measure ratio with an ultralight BEC dark sector condensate.
-\item Horizon-condensate Boltzmann damping recovers flat LCDM as an exact limit.
-\item Calibrated RBIC-1p beats LCDM, wCDM, and w0waCDM in BIC across 3 SN suites.
-\item KiDS-Legacy DR5 shear variance bounds Jeans cutoff k* >= 0.35 h/Mpc.
+\item Exact weff(a)+PPF: dchi2=-10.40 (PP+, 2.8 sigma), dAIC=-6.40, dBIC=+5.07.
+\item DES-SN5YR and Union3 beat LCDM in BIC: dBIC=-3.90 (4.0s) and -1.94 (3.5s).
+\item Joint KiDS-DR5 fit yields k* > 0.56 h/Mpc (dchi2 = -2.02, 1.4 sigma).
 \end{highlights}
 
 %% Keywords
@@ -55,7 +55,7 @@ Modified measure theory \sep Bose-Einstein condensate \sep Dynamical dark energy
 \section{Introduction}
 \label{sec:intro}
 
-The $\Lambda$CDM model of cosmology remains the most observationally successful paradigm describing the evolution of the universe at the background level. However, as observational precision has tightened into the sub-percent regime, significant empirical anomalies have emerged—most notably the Hubble tension ($H_0$) \cite{DiValentino2021}, the growth-of-structure tension ($S_8$) \cite{Moresco2022}, and hints of dynamical dark energy from recent DESI BAO measurements \cite{DESI2024, DESI2025_DR2}—alongside the longstanding cosmological constant and coincidence problems \cite{Weinberg1989}.
+The $\Lambda$CDM model of cosmology remains the most observationally successful paradigm describing the evolution of the universe at the background level. However, as observational precision has tightened into the sub-percent regime, significant empirical anomalies have emerged—most notably the Hubble tension ($H_0$) \cite{DiValentino2021, zhang2025_251207281}, the growth-of-structure tension ($S_8$) \cite{Moresco2022}, and ongoing debate over dynamical dark energy from recent DESI DR2 BAO, Lyman-$\alpha$, CMB, and supernova analyses \cite{DESI2024, DESI2025_DR2, capozziello2025_251021976, li2025_251122512, wang2026_260910567} (though see \cite{wang2025_250415222} for a skeptical reassessment of the statistical significance)—alongside the longstanding cosmological constant and coincidence problems \cite{Weinberg1989}.
 
 Modified Measure Theory (MMT), pioneered by Guendelman et al.~\cite{Guendelman1999} and generalized by Sur \cite{Sur2019, Sur2021}, replaces the standard volume element $\sqrt{-g}\,d^4x$ with a dynamical measure $\Phi\,d^4x$ constructed from four auxiliary scalar fields $\varphi^a$. This decouples bare vacuum energy from spacetime curvature, naturally inducing dynamical dark energy and non-Riemannian connection shifts \cite{Hehl1976}. However, the physical origin of the measure degrees of freedom in MMT has historically remained phenomenological.
 
@@ -63,7 +63,7 @@ Concurrently, the dark sector is increasingly modeled using ultralight scalar fi
 
 Recent advances in Poincar\'e gauge theory and BEC dark matter numerics provide complementary context. Bahamonde and Valcarcel \cite{2603.19140} and Cvetkovi\'c et al.~\cite{2511.15106} explored torsion couplings around rotating black holes, while Koivisto et al.~\cite{Koivisto2026} studied Spin(4) gauge-theoretic unification with a Cartan khronon field. On the dark matter side, Gross-Pitaevskii-Poisson (GPP) simulations by Alvarez-Rios et al.~\cite{2506.17535} and Sivakumar et al.~\cite{2603.18880} demonstrate that BECDM vortex lines and quantum pressure modes imprint on baryonic structures, sharing the same Madelung hydrodynamic structure as the BEC sector in our action.
 
-In this work, we: (i) formulate the MMT--BEC action and clarify the conformal/Weyl nature of its scalar-sourced connection; (ii) derive the quantum-torsional Raychaudhuri identity and high-density bounce scale $\ell_{\rm bounce}$; (iii) motivate a horizon-condensate Boltzmann damping factor for late-time dark energy activation while preserving $\Lambda$CDM as an exact limit; and (iv) confront the resulting effective background parameterization against 2025--2026 multi-probe MCMC data (CC, DESI DR2, Planck 2018, SDSS $f\sigma_8$, Pantheon+, DES-SN5YR, Union3) and a 4-bin KiDS-Legacy DR5 shear variance check.
+In this work, we: (i) formulate the MMT--BEC action and clarify the conformal/Weyl nature of its scalar-sourced connection; (ii) derive the quantum-torsional Raychaudhuri identity and high-density bounce scale $\ell_{\rm bounce}$; (iii) motivate a horizon-condensate Boltzmann damping factor for late-time dark energy activation while preserving $\Lambda$CDM as an exact limit; (iv) confront the resulting effective background parameterization against 2025--2026 multi-probe MCMC data (CC, DESI DR2, Planck 2018, SDSS $f\sigma_8$, Pantheon+, DES-SN5YR, Union3) and a 4-bin KiDS-Legacy DR5 shear variance check; and (v) perform effective $w_{\rm eff}(a)$ + PPF fluid perturbation MCMC and minimization in \texttt{CAMB} and \texttt{Cobaya} against full Planck 2018 TT/TE/EE, CMB lensing, DESI DR2 BAO, and Pantheon+ (plus DES-SN5YR, Union3, and SDSS DR16 RSD), together with a joint Bayesian KiDS-Legacy DR5 Jeans-scale consistency check and $f\sigma_8(z)$ comparison.
 
 \section{The Unified MMT-BEC Action}
 \label{sec:action}
@@ -199,7 +199,7 @@ Because $\mathcal{B}_{\rm RB}(z)$ is an explicit function of $H(z)$ rather than 
 where $\Omega_{\Lambda 0} \equiv 1 - \Omega_m - \Omega_r$, $\Omega_r = \Omega_m/(1+z_{\rm eq})$, $\gamma_T$ parameterizes an effective power-law measure scaling $\chi(z) \propto (1+z)^{-\gamma_T}$, and $\xi_{\rm RB} \ge 0$ governs Boltzmann horizon damping. Equation~\eqref{eq:friedmann} satisfies $E(0) = 1$ identically.
 
 \subsection*{Comparison with Running Vacuum and Holographic Dark Energy}
-Equation~\eqref{eq:friedmann} belongs to the broader class of $H$-dependent dynamical dark energy parameterizations, notably Running Vacuum Models (RVM) where $\rho_{\rm vac}(H) = c_0 + \nu H^2$ \cite{Sola2018}, and Holographic Dark Energy (HDE) models tied to the future event or apparent horizon \cite{Li2004, Wang2017}. Three features distinguish the RBIC framework:
+Equation~\eqref{eq:friedmann} belongs to the broader class of $H$-dependent dynamical dark energy parameterizations, notably Running Vacuum Models (RVM) where $\rho_{\rm vac}(H) = c_0 + \nu H^2$ \cite{Sola2018}, and Holographic Dark Energy (HDE) models tied to the future event or apparent horizon \cite{Li2004, Wang2017}. Recent analyses have similarly examined apparent-horizon generalized second-law constraints on smooth phantom crossing in $f(H)$ cosmologies \cite{Cruz2026_GSL} and unified dark-sector fluids with vanishing sound speed from broken diffeomorphisms \cite{deCruzPerez2026}. Three features distinguish the RBIC framework:
 \begin{enumerate}
     \item \textbf{Geometric--Condensate Unification:} The measure-to-metric ratio $\chi = |\Psi_I|^2/\rho_0$ links the MMT conformal degree of freedom to an ultralight BEC dark sector, yielding both a high-density Raychaudhuri bounce scale $\ell_{\rm bounce}$ and a cosmological Jeans scale $\lambda_J$.
     \item \textbf{Exponential Horizon Activation:} Whereas polynomial $\nu H^2$ RVM terms modify early-time expansion unless $\nu \ll 1$, the Boltzmann factor $\exp[-\xi_{\rm RB}(E-1)]$ shuts off exponentially at $z \gg 1$ ($E \gg 1$) while preserving flat $\Lambda$CDM identically at $(\gamma_T, \xi_{\rm RB}) = (0,0)$.
@@ -312,6 +312,125 @@ We note transparently that this 4-bin cell-variance check does not marginalize o
     \label{fig:kids_shear}
 \end{figure}
 
+\section{Effective $w_{\rm eff}(a)$ and PPF Perturbation Analysis}
+\label{sec:perturbations}
+
+\subsection{Effective $w_{\rm eff}(a)$ Implementation in \texttt{CAMB} (\texttt{RBICCAMB})}
+To move beyond background distance priors and confront the RBIC expansion history with the full CMB temperature, polarization, and lensing anisotropy spectra alongside large-scale structure growth, we implement a custom \texttt{Cobaya} theory subclass \texttt{RBICCAMB} built atop \texttt{CAMB}~\cite{Lewis2000}. At each MCMC evaluation, a vectorized Newton--Raphson solver integrates the implicit RBIC Friedmann equation~\eqref{eq:friedmann} on a 400-point scale-factor grid $a \in [10^{-6}, 1]$ in $\sim 1\;\mathrm{ms}$ (residual accuracy $4.3\times 10^{-14}$), evaluates the exact effective equation of state $w_{\rm eff}(a)$ via Eq.~\eqref{eq:weff_rbic}, and injects the tabulated $(a, w_{\rm eff}(a))$ profile into \texttt{CAMB}'s Parameterized Post-Friedmann (\texttt{DarkEnergyPPF}) fluid module. This approach parallels recent Boltzmann-level tests of theoretically restricted $w_{\rm eff}(a)$ trajectories against DESI DR2, Planck, and Pantheon+ using effective dark-energy fluid perturbations \cite{Amendola2026}. We emphasize transparently that \texttt{DarkEnergyPPF} is a phenomenological fluid parameterization enabling smooth numerical integration across the phantom-divide crossing $w_{\rm eff}(z_{\rm ph}) = -1$; it does not constitute a fundamental proof of ghost-free stability from a covariant Lagrangian, nor are RBIC's internal measure ($\chi$), gradient-torsion, or BEC Jeans degrees of freedom explicitly perturbed inside \texttt{CAMB}. Meanwhile, the Boltzmann factor $\exp[-\xi_{\rm RB}(E-1)]$ drives $w_{\rm eff}(a) \to -1$ (with $\Omega_{\rm DE,eff}/\Omega_{\rm tot} \to 0$) at recombination ($z \sim 1100$).
+
+\subsection{Planck 2018 + Lensing + DESI DR2 + Pantheon+ Constraints}
+We sample the 9-parameter exact $w_{\rm eff}(a)$+PPF RBIC model $(H_0, \Omega_b h^2, \Omega_c h^2, \tau, \ln(10^{10} A_s), n_s,$ $\gamma_T, \xi_{\rm RB}, A_{\rm Planck})$ and the 7-parameter flat $\Lambda$CDM baseline on the identical six-likelihood suite in \texttt{Cobaya}: Planck 2018 low-$\ell$ $TT$ and $EE$, Planck 2018 high-$\ell$ \texttt{plik} TTTEEE (\texttt{lite\_native}), Planck 2018 CMB lensing (\texttt{native}), DESI DR2 BAO, and Pantheon+ SN. The \texttt{lcdm\_baseline} chain converged to $\hat{R}-1 = 0.0280$ ($14{,}280$ accepted samples), and \texttt{rbic\_exact} reached $\hat{R}-1 = 0.0309$ ($25{,}000$ accepted samples). Because MCMC chains with $\hat{R}-1 \approx 0.02\text{--}0.03$ can under-sample the exact global maximum likelihood, we additionally run \texttt{Cobaya}'s \texttt{bobyqa} minimizer for \emph{both} RBIC and $\Lambda$CDM across every dataset suite.
+
+Tables~\ref{tab:pert_chi2} and~\ref{tab:pert_params} summarize the \texttt{bobyqa}-minimized per-likelihood $\chi^2$ breakdown and marginalized parameter constraints. Exact $w_{\rm eff}(a)$+PPF RBIC achieves $\chi^2_{\min} = 2422.713$ versus $2433.109$ for $\Lambda$CDM, yielding $\Delta\chi^2 = -10.396$ ($2.77\sigma$, $p = 5.53\times 10^{-3}$ for 2 d.o.f.), $\Delta\mathrm{AIC} = -6.40$ ($k_{\rm extra}=2$), and $\Delta\mathrm{BIC} = +5.07$ ($N_{\rm eff} \approx 2283$, favoring $\Lambda$CDM on BIC). The $\chi^2$ reduction is distributed across Planck high-$\ell$ TTTEEE ($\Delta\chi^2 = -4.022$), DESI DR2 BAO ($\Delta\chi^2 = -3.603$), Pantheon+ ($\Delta\chi^2 = -2.957$), Planck lensing ($\Delta\chi^2 = -0.271$), and Planck low-$\ell$ $EE$ ($\Delta\chi^2 = -0.143$).
+
+\begin{table}[htbp]
+\centering
+\caption{Per-likelihood best-fit $\chi^2$ breakdown from \texttt{Cobaya} \texttt{bobyqa} minimization for Exact $w_{\rm eff}(a)$+PPF RBIC vs.\ $\Lambda$CDM on Planck 2018 + Lensing + DESI DR2 + Pantheon+.}
+\label{tab:pert_chi2}
+\resizebox{\textwidth}{!}{\begin{tabular}{lccc}
+\toprule
+\textbf{Likelihood / Criterion} & \textbf{Exact RBIC} & \textbf{$\Lambda$CDM} & \textbf{$\Delta\chi^2$ (RBIC $-\Lambda$CDM)} \\
+\midrule
+Planck 2018 low-$\ell$ $TT$ & $23.101$ & $22.499$ & $+0.601$ \\
+Planck 2018 low-$\ell$ $EE$ & $396.520$ & $396.663$ & $-0.143$ \\
+Planck 2018 high-$\ell$ \texttt{plik} TTTEEE (lite) & $582.596$ & $586.618$ & $-4.022$ \\
+Planck 2018 CMB lensing (native) & $8.714$ & $8.985$ & $-0.271$ \\
+DESI DR2 BAO & $9.159$ & $12.762$ & $-3.603$ \\
+Pantheon+ SN & $1402.624$ & $1405.581$ & $-2.957$ \\
+\midrule
+\textbf{Total $\chi^2_{\min}$} & $\mathbf{2422.713}$ & $\mathbf{2433.109}$ & $\mathbf{-10.396}$ ($2.77\sigma$) \\
+$\Delta\mathrm{AIC}$ ($\Delta k = 2$) & — & — & $\mathbf{-6.40}$ \\
+$\Delta\mathrm{BIC}$ ($N_{\rm eff} \approx 2283$) & — & — & $+5.07$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Marginalized posterior means ($\pm 1\sigma$) from full \texttt{Cobaya} Boltzmann-perturbation chains on Planck 2018 TT/TE/EE + Lensing + DESI DR2 + Pantheon+.}
+\label{tab:pert_params}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Parameter} & \textbf{Exact RBIC} & \textbf{$\Lambda$CDM} \\
+\midrule
+$H_0\;[\mathrm{km\,s^{-1}\,Mpc^{-1}}]$ & $67.67 \pm 0.59$ & $68.32 \pm 0.29$ \\
+$\Omega_b h^2$ & $0.02241 \pm 0.00013$ & $0.02253 \pm 0.00012$ \\
+$\Omega_c h^2$ & $0.11947 \pm 0.00091$ & $0.11782 \pm 0.00065$ \\
+$\tau$ & $0.0537 \pm 0.0074$ & $0.0603 \pm 0.0070$ \\
+$n_s$ & $0.9664 \pm 0.0037$ & $0.9707 \pm 0.0033$ \\
+$\Omega_m$ & $0.3113 \pm 0.0055$ & $0.3020 \pm 0.0037$ \\
+$\sigma_8$ (linear, no Jeans) & $0.8142 \pm 0.0095$ & $0.8084 \pm 0.0060$ \\
+$S_8$ (linear, no Jeans) & $0.8293 \pm 0.0097$ & $0.8112 \pm 0.0085$ \\
+$r_{\rm drag}\;[\mathrm{Mpc}]$ & $147.19 \pm 0.22$ & $147.51 \pm 0.19$ \\
+$\gamma_T$ & $0.707 \pm 0.278$ & $0$ (fixed) \\
+$\xi_{\rm RB}$ & $0.605 \pm 0.251$ & $0$ (fixed) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figures~\ref{fig:pert_corner}, \ref{fig:pert_rbic_corner}, and \ref{fig:cmb_residuals} display the joint cosmological posteriors, the $(\gamma_T, \xi_{\rm RB})$ correlation plane, and the CMB $C_\ell^{\rm TT, TE, EE, \phi\phi}$ fractional residuals relative to $\Lambda$CDM. Because the Boltzmann factor suppresses dark energy at recombination ($r_{\rm drag} = 147.19 \pm 0.22\;\mathrm{Mpc}$), the acoustic peaks remain preserved within $\lesssim 1\text{--}2\%$ while late-time ISW and lensing potentials shift gently, explaining why RBIC does not resolve the local $H_0$ tension ($H_0 = 67.67 \pm 0.59\;\mathrm{km\,s^{-1}\,Mpc^{-1}}$).
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.92\textwidth]{fig1_rbic_vs_lcdm_corner.png}
+    \caption{Joint 68\% and 95\% CL posterior contours comparing Exact RBIC (\texttt{rbic\_exact}) against $\Lambda$CDM (\texttt{lcdm\_baseline}) from full Planck 2018 TT/TE/EE + CMB Lensing + DESI DR2 BAO + Pantheon+.}
+    \label{fig:pert_corner}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.80\textwidth]{fig1b_rbic_params_corner.png}
+    \caption{Posterior correlations among the RBIC dynamical parameters $(\gamma_T, \xi_{\rm RB})$ and $(H_0, \Omega_m, \sigma_8, S_8)$ in the exact Boltzmann chain.}
+    \label{fig:pert_rbic_corner}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.92\textwidth]{fig2_cmb_residuals.png}
+    \caption{Best-fit CMB temperature ($TT$), polarization ($TE$, $EE$), and lensing ($\phi\phi$) power spectra and fractional residuals relative to $\Lambda$CDM.}
+    \label{fig:cmb_residuals}
+\end{figure}
+
+\subsection{Robustness Across Supernova Suites and SDSS DR16 RSD}
+To verify that the preference over $\Lambda$CDM is not an artifact of a single supernova compilation or the omission of redshift-space distortion (RSD) clustering, we run three additional exact $w_{\rm eff}(a)$+PPF \texttt{RBICCAMB} MCMC chains and \texttt{bobyqa} minimizations (for both RBIC and $\Lambda$CDM) combining Planck 2018 TT/TE/EE + Lensing + DESI DR2 with: (i) \textbf{DES-SN5YR} ($\hat{R}-1 = 0.0204$), (ii) \textbf{Union3} ($\hat{R}-1 = 0.0291$), and (iii) \textbf{SDSS DR16 LRG+QSO BAO/RSD + Pantheon+} ($\hat{R}-1 = 0.0246$). Because $\xi_{\rm RB} \ge 0$ sits near a hard prior boundary, we quantify significance directly from the \texttt{bobyqa} likelihood-ratio $\Delta\chi^2$ (2 d.o.f.) relative to $\Lambda$CDM on the identical dataset rather than from posterior mean/$\sigma$ ratios. As summarized in Table~\ref{tab:pert_robustness}, RBIC achieves $\Delta\chi^2 = -19.56$ ($4.03\sigma$, $\Delta\mathrm{BIC} = -3.90$) with DES-SN5YR, $\Delta\chi^2 = -15.08$ ($3.46\sigma$, $\Delta\mathrm{BIC} = -1.94$) with Union3, and $\Delta\chi^2 = -12.34$ ($3.08\sigma$, $\Delta\mathrm{BIC} = +3.14$) when adding SDSS DR16 RSD.
+
+\begin{table}[htbp]
+\centering
+\caption{Robustness of Exact $w_{\rm eff}(a)$+PPF RBIC (\texttt{RBICCAMB}) vs.\ $\Lambda$CDM across supernova compilations and SDSS DR16 BAO/RSD (all combined with Planck 2018 TT/TE/EE + Lensing + DESI DR2). $\chi^2_{\min}$ and $\Delta\chi^2$ are obtained from \texttt{Cobaya} \texttt{bobyqa} minimization for both models.}
+\label{tab:pert_robustness}
+\resizebox{\textwidth}{!}{\begin{tabular}{lccccccccc}
+\toprule
+\textbf{Dataset Suite} & $\hat{R}-1$ & $\chi^2_{\min,\rm RBIC}$ & $\chi^2_{\min,\Lambda\rm CDM}$ & $\Delta\chi^2$ & Sig.\ (2 d.o.f.) & $\Delta\mathrm{AIC}$ & $\Delta\mathrm{BIC}$ & $\gamma_T$ & $\xi_{\rm RB}$ \\
+\midrule
++ Pantheon+ ($N_{\rm eff}\approx 2283$) & $0.0309$ & $2422.71$ & $2433.11$ & $-10.40$ & $2.77\sigma$ & $-6.40$ & $+5.07$ & $0.707 \pm 0.278$ & $0.605 \pm 0.251$ \\
++ DES-SN5YR ($N_{\rm eff}\approx 2513$) & $0.0204$ & $2657.38$ & $2676.94$ & $-19.56$ & $4.03\sigma$ & $-15.56$ & $-3.90$ & $1.000 \pm 0.296$ & $0.798 \pm 0.267$ \\
++ Union3 ($N_{\rm eff}\approx 715$)    & $0.0291$ & $1040.77$ & $1055.85$ & $-15.08$ & $3.46\sigma$ & $-11.08$ & $-1.94$ & $1.167 \pm 0.361$ & $0.882 \pm 0.294$ \\
++ SDSS RSD + PP+ ($N_{\rm eff}\approx 2291$) & $0.0246$ & $2435.83$ & $2448.17$ & $-12.34$ & $3.08\sigma$ & $-8.34$ & $+3.14$ & $0.702 \pm 0.270$ & $0.614 \pm 0.240$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+We emphasize why RBIC is physically distinct from a purely phenomenological $w_0w_a$CDM extension of $\Lambda$CDM: a linear $(w_0, w_a)$ parameterization lacks an underlying covariant action, has no built-in early-time shutoff at recombination, offers no high-density singularity bounce ($\ell_{\rm bounce}$), and provides no small-scale $P(k)$ suppression mechanism. Within RBIC, the same MMT--BEC framework naturally motivates both the late-time Boltzmann-damped dark energy evolution ($\Delta\chi^2 = -10.40\text{ to }-19.56$ vs.\ $\Lambda$CDM across the four suites, competitive with recent DESI DR2 + CMB benchmarks such as restricted nonlocal CPL dynamics \cite{Amendola2026} and three-form phantom-crossing dark energy \cite{BouhmadiLopez2026_3form}, which likewise find $\Delta\mathrm{BIC} > 0$ on Pantheon+ and do not resolve $H_0$) and the small-scale BEC Jeans cutoff $k_\star$.
+
+\subsection{Joint Bayesian Inference of the BEC Jeans Scale ($k_\star$) and $f\sigma_8(z)$}
+Rather than treating the BEC Jeans scale $k_\star$ as a fixed post-hoc parameter, we perform a joint Bayesian marginalization over $k_\star^{-1} \in [0, 3.0]\;h^{-1}\mathrm{Mpc}$ (uniform prior, where $k_\star^{-1}=0$ recovers unsuppressed CDM) across $400$ draws from the converged Planck 2018 + Lensing + DESI DR2 + Pantheon+ \texttt{rbic\_exact} posterior combined with the 4-bin KiDS-Legacy DR5 real-space shear variance likelihood ($13.5\times 10^6$ galaxies) using the BEC Jeans filter $P_{\rm BEC}(k) = P_{\rm CDM}(k)/[1+(k/k_\star)^2]$. Because $k_\star$ only suppresses small-scale power ($k \gtrsim 0.3\;h\,\mathrm{Mpc}^{-1}$), the primary CMB, BAO, and SN likelihoods remain unaffected while the KiDS-Legacy DR5 likelihood constrains $k_\star^{-1}$ directly.
+
+As shown in Fig.~\ref{fig:joint_kids}, the joint Bayesian marginalization yields $k_\star^{-1} = 0.915^{+0.522}_{-0.510}\;h^{-1}\mathrm{Mpc}$ (95\% CL lower bound $k_\star > 0.556\;h\,\mathrm{Mpc}^{-1}$), reducing the marginalized KiDS-Legacy DR5 $\chi^2$ from $3.905$ (unsuppressed CDM) to $1.883$ ($\Delta\chi^2_{\rm KiDS} = -2.022$, $\sim 1.4\sigma$ for 1 extra parameter). We note transparently that this does \emph{not} constitute an independent detection of $k_\star$: $\Lambda$CDM already gives $S_8 = 0.811 \pm 0.0085$ (Table~\ref{tab:pert_params}), which is consistent with KiDS-Legacy DR5 ($0.815 \pm 0.018$ \cite{Wright2025}), whereas RBIC first raises linear $S_8$ to $0.829 \pm 0.010$ and the Jeans filter returns $S_8^{\rm BEC} = 0.811^{+0.013}_{-0.017}$ back to the KiDS-Legacy range. Furthermore, if $k_\star \sim 1\;h\,\mathrm{Mpc}^{-1}$ is applied universally to total $P(k)$, a fully self-consistent future Boltzmann analysis must also propagate this small-scale cutoff into CMB lensing and $f\sigma_8$ likelihoods (whereas if the ultralight BEC is a subdominant dark matter fraction, the single-scale Jeans filter applies only to that component). Meanwhile, on large linear scales ($k \ll k_\star$), the predicted growth rate $f\sigma_8(z)$ (Fig.~\ref{fig:pk_jeans}) remains consistent with SDSS/eBOSS DR16 RSD measurements.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.98\textwidth]{fig3_pk_jeans_s8_fsigma8.png}
+    \caption{(a) Best-fit linear matter power spectrum $P(k)$ and BEC Jeans-filtered spectra; (b) $S_8^{\rm BEC}(k_\star)$ vs.\ KiDS-1000 and DES-Y3 bands; (c) Linear growth rate $f\sigma_8(z)$ vs.\ SDSS/eBOSS DR16 RSD data.}
+    \label{fig:pk_jeans}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.95\textwidth]{fig4_joint_kids_posterior.png}
+    \caption{Joint Bayesian marginalization over the converged Planck 2018 + DESI DR2 + Pantheon+ \texttt{rbic\_exact} posterior and the 4-bin KiDS-Legacy DR5 shear variance: (a) marginalized posterior on $k_\star^{-1}$ ($k_\star > 0.556\;h\,\mathrm{Mpc}^{-1}$ at 95\% CL); (b) joint posterior on $S_8^{\rm BEC} = 0.811^{+0.013}_{-0.017}$ compared against KiDS-Legacy DR5 ($0.815 \pm 0.018$) and linear RBIC ($0.829 \pm 0.010$).}
+    \label{fig:joint_kids}
+\end{figure}
+
 \section*{Consistency Check: Recovering $\Lambda$CDM in the Limit}
 \label{sec:limit}
 
@@ -332,17 +451,17 @@ While the condensate four-velocity $u^\mu$ defines a cosmological rest frame (an
 
 \begin{enumerate}
     \item \textbf{Effective Equation of State \& Phantom Crossing:} $w_{\rm eff}(z)$ transitions from $\approx -0.88$ at $z=0$ across $-1$ at $z_{\rm ph} \approx 0.51$, testable by DESI full-survey, Euclid, and Rubin/LSST.
-    \item \textbf{Small-Scale Power Cutoff Constraint:} Our 4-bin KiDS-Legacy DR5 shear variance check places a lower bound $k_\star \gtrsim 0.35\;h\,\mathrm{Mpc}^{-1}$ ($\lambda_J = 2\pi/k_\star \lesssim 18\;h^{-1}\mathrm{Mpc} \approx 26\;\mathrm{Mpc}$; $k_\star \le 0.25\;h\,\mathrm{Mpc}^{-1}$ is excluded at $\Delta\chi^2 \ge 8.6$, $>2.9\sigma$). Stronger constraints on the BEC mass fraction and self-interaction $\lambda_I$ will come from Euclid/Rubin cosmic shear and Lyman-$\alpha$ forest data.
+    \item \textbf{Small-Scale Power Cutoff Constraint:} Joint Bayesian marginalization of the Planck+DESI+Pantheon+ posterior with our 4-bin KiDS-Legacy DR5 shear variance yields $k_\star^{-1} = 0.915^{+0.522}_{-0.510}\;h^{-1}\mathrm{Mpc}$ ($k_\star > 0.556\;h\,\mathrm{Mpc}^{-1}$ at 95\% CL) and $S_8^{\rm BEC} = 0.811^{+0.013}_{-0.017}$. Stronger constraints on the BEC mass fraction and self-interaction $\lambda_I$ will come from Euclid/Rubin cosmic shear and Lyman-$\alpha$ forest data.
     \item \textbf{Non-Dispersive Propagation:} Massless propagation remains strictly non-dispersive ($v(E)=c$) at gamma-ray energies testable by CTA.
 \end{enumerate}
 
 \section{Conclusion}
 \label{sec:conclusion}
 
-We have presented the foundational MMT--BEC framework of Relativistic Bose Interval Cosmology, clarifying the conformal/Weyl nature of the scalar-sourced connection, deriving the high-density bounce scale $\ell_{\rm bounce}$ from the quantum-torsional Raychaudhuri identity (\ref{app:tmmt}), and motivating a Boltzmann horizon-condensate damping factor that preserves $\Lambda$CDM identically at $(\gamma_T, \xi_{\rm RB}) = (0,0)$. Tested against Cosmic Chronometers, DESI DR2 BAO, Planck 2018 priors, SDSS $f\sigma_8$, and Pantheon+, DES-SN5YR, and Union3 supernovae, the full two-parameter RBIC parameterization ($k=6$) matches $w_0w_a$CDM ($\Delta\mathrm{BIC} = +5.99, +4.36, -4.31$ vs.\ $\Lambda$CDM), while the calibrated one-parameter branch ($\gamma_T = 1.20\,\xi_{\rm RB}$, $z_{\rm ph} \approx 0.51$) achieves $\Delta\mathrm{BIC} = -1.41$ to $-7.74$ (outperforming constant-$w$ $w$CDM across all three suites). A 4-bin KiDS-Legacy DR5 shear variance check places a lower bound $k_\star \gtrsim 0.35\;h\,\mathrm{Mpc}^{-1}$ ($\lambda_J \lesssim 26\;\mathrm{Mpc}$) while remaining consistent with free-$\sigma_8$ $\Lambda$CDM.
+We have presented the foundational MMT--BEC framework of Relativistic Bose Interval Cosmology, clarifying the conformal/Weyl nature of the scalar-sourced connection, deriving the high-density bounce scale $\ell_{\rm bounce}$ from the quantum-torsional Raychaudhuri identity (\ref{app:tmmt}), and motivating a Boltzmann horizon-condensate damping factor that preserves $\Lambda$CDM identically at $(\gamma_T, \xi_{\rm RB}) = (0,0)$. Tested at the background level against Cosmic Chronometers, DESI DR2 BAO, Planck 2018 priors, SDSS $f\sigma_8$, and Pantheon+, DES-SN5YR, and Union3 supernovae, the full two-parameter RBIC parameterization ($k=6$) matches $w_0w_a$CDM ($\Delta\mathrm{BIC} = +5.99, +4.36, -4.31$ vs.\ $\Lambda$CDM), while the calibrated one-parameter branch ($\gamma_T = 1.20\,\xi_{\rm RB}$, $z_{\rm ph} \approx 0.51$) achieves $\Delta\mathrm{BIC} = -1.41$ to $-7.74$. Extending the analysis to effective $w_{\rm eff}(a)$+PPF perturbations in \texttt{CAMB} and \texttt{Cobaya} against Planck 2018 TT/TE/EE, CMB lensing, DESI DR2 BAO, and Pantheon+, \texttt{bobyqa} minimization yields $\Delta\chi^2 = -10.40$ ($2.77\sigma$, $\Delta\mathrm{AIC} = -6.40$, $\Delta\mathrm{BIC} = +5.07$), strengthening to $\Delta\chi^2 = -19.56$ ($4.03\sigma$, $\Delta\mathrm{BIC} = -3.90$) with DES-SN5YR, $-15.08$ ($3.46\sigma$, $\Delta\mathrm{BIC} = -1.94$) with Union3, and $-12.34$ ($3.08\sigma$, $\Delta\mathrm{BIC} = +3.14$) with SDSS DR16 RSD. While early-time CMB physics ($r_{\rm drag} = 147.19 \pm 0.22\;\mathrm{Mpc}$) leaves the $H_0$ tension unresolved, joint marginalization with 4-bin KiDS-Legacy DR5 shear variance yields $k_\star > 0.556\;h\,\mathrm{Mpc}^{-1}$ (95\% CL, $\Delta\chi^2_{\rm KiDS} = -2.02$, $1.4\sigma$) and $S_8^{\rm BEC} = 0.811^{+0.013}_{-0.017}$, restoring consistency with KiDS-Legacy DR5 ($0.815 \pm 0.018$).
 
 \section*{Data and Code Availability}
-All observational datasets used in this work are publicly available (Pantheon+SH0ES, DES-SN5YR, Union3, DESI DR2 BAO, Cosmic Chronometers, Planck 2018 distance priors, SDSS DR16 $f\sigma_8$, and KiDS-Legacy DR5). Reproducibility tables (\texttt{RBIC\_Foundations\_Proof\_Tables.xlsx} and CSV exports), the extracted KiDS-Legacy DR5 shear summary (\texttt{kids\_legacy\_summary.npz}), and standalone Python \texttt{emcee} and verification scripts are included in the accompanying \texttt{supplementary\_data/} archive and hosted at \url{https://github.com/shaktiraomani/RBIC_Foundations} (a permanent Zenodo DOI will be minted prior to final publication).
+All observational datasets used in this work are publicly available (Pantheon+SH0ES, DES-SN5YR, Union3, DESI DR2 BAO, Cosmic Chronometers, Planck 2018 TT/TE/EE and lensing, SDSS DR16 BAO/RSD, and KiDS-Legacy DR5). Reproducibility tables (\texttt{RBIC\_Foundations\_Proof\_Tables.xlsx} and CSV exports), the extracted KiDS-Legacy DR5 shear summary (\texttt{kids\_legacy\_summary.npz}), the custom \texttt{RBICCAMB} theory module (\texttt{rbic\_camb\_theory.py}), \texttt{Cobaya} YAML configurations, joint KiDS-DR5 Bayesian marginalization script (\texttt{joint\_kids\_bayesian.py}), and \texttt{emcee} verification scripts are included in the accompanying \texttt{supplementary\_data/} archive and hosted at \url{https://github.com/shaktiraomani/RBIC_Foundations} (a permanent Zenodo DOI will be minted prior to final publication).
 
 \section*{Preprint Note}
 This article is an expanded and revised version of the preprint deposited at the SSRN Electronic Journal: \href{https://ssrn.com/abstract=7656002}{doi:10.2139/ssrn.7656002}.
@@ -355,7 +474,7 @@ Starting from the metric-affine Ricci identity Eq.~\eqref{eq:ricci_id},
 \begin{equation}
     \left(\nabla^{(\Gamma)}_\mu \nabla^{(\Gamma)}_\nu - \nabla^{(\Gamma)}_\nu \nabla^{(\Gamma)}_\mu\right) u^\lambda = R^\lambda_{\ \sigma\mu\nu}(\Gamma) u^\sigma - T^\sigma_{\ \mu\nu} \nabla^{(\Gamma)}_\sigma u^\lambda,
 \end{equation}
-we contract with $u^\nu$ and take the trace $\lambda = \mu$. Using $u^\nu \nabla^{(\Gamma)}_\nu u^\mu = a^\mu$ (plus the contorsion shift from Eq.~\eqref{eq:contorsion_def}), the left-hand side becomes $\frac{d\theta}{d\tau} + B_{\mu\nu}B^{\nu\mu} - \nabla_\mu a^\mu - \mathcal{T}_{\rm comp}$, where $B_{\mu\nu} \equiv \nabla^{(\Gamma)}_\nu u_\mu$ decomposes as
+we contract with $u^\nu$ and take the trace $\lambda = \mu$. Using $u^\nu \nabla^{(\Gamma)}_\nu u^\mu = a^\mu$ (with the contorsion shift from Eq.~\eqref{eq:contorsion_def}), the left-hand side becomes $\frac{d\theta}{d\tau} + B_{\mu\nu}B^{\nu\mu} - \nabla_\mu a^\mu - \mathcal{T}_{\rm comp}$, where $\mathcal{T}_{\rm comp} \equiv u^\nu\nabla_\nu(K^\lambda_{\ \mu\lambda} u^\mu) + \nabla_\mu(K^\lambda_{\ \nu\lambda} u^\nu u^\mu - K^\mu_{\ \nu\lambda}u^\nu u^\lambda)$ collects the frame-dependent compressive contorsion-divergence terms and $B_{\mu\nu} \equiv \nabla^{(\Gamma)}_\nu u_\mu$ decomposes as
 \begin{equation}
     B_{\mu\nu} = \frac{1}{3}\theta h_{\mu\nu} + \sigma_{\mu\nu} + \omega_{\mu\nu} - a_\mu u_\nu + K^\lambda_{\ \mu\nu} u_\lambda.
 \end{equation}
@@ -363,17 +482,149 @@ For the pure-gradient contorsion $K^\lambda_{\ \mu\nu} = \frac{1}{2}(\delta^\lam
 \begin{equation}
     K^\lambda_{\ \mu\nu} u_\lambda = \frac{1}{2}\left(u_\mu \partial_\nu\ln\chi - u_\nu \partial_\mu\ln\chi + g_{\mu\nu} u^\sigma\partial_\sigma\ln\chi\right).
 \end{equation}
-Substituting $T^\sigma_{\ \mu\nu} = \delta^\sigma_\mu\partial_\nu\ln\chi - \delta^\sigma_\nu\partial_\mu\ln\chi$ into the torsion term $-T^\sigma_{\ \mu\nu} u^\nu \nabla^{(\Gamma)}_\sigma u^\mu$ gives
+Since $h^{\mu\nu} u_\mu = 0$ and $h^{\mu\nu} g_{\mu\nu} = 3$, the cross-term between $\frac{1}{3}\theta h_{\mu\nu}$ and $K^\lambda_{\ \mu\nu}u_\lambda$ in $B_{\mu\nu}B^{\nu\mu}$ evaluates to $2 \cdot \frac{1}{3}\theta \cdot \frac{1}{2}\cdot 3\,(u^\nu\partial_\nu\ln\chi) = +\theta\,u^\nu\partial_\nu\ln\chi$, while the remaining quadratic contorsion contraction gives $(K^\lambda_{\ \mu\nu}u_\lambda)(K^{\rho\nu\mu}u_\rho) = \frac{1}{2}(\partial_\mu\ln\chi)(\partial^\mu\ln\chi) - (u^\mu\partial_\mu\ln\chi)^2$. Substituting $T^\sigma_{\ \mu\nu} = \delta^\sigma_\mu\partial_\nu\ln\chi - \delta^\sigma_\nu\partial_\mu\ln\chi$ into the torsion term $-T^\sigma_{\ \mu\nu} u^\nu \nabla^{(\Gamma)}_\sigma u^\mu$ gives
 \begin{equation}
-    -T^\sigma_{\ \mu\nu} u^\nu B^\mu_{\ \sigma} = -\left(\theta\, u^\nu\partial_\nu\ln\chi - u^\nu \partial_\mu\ln\chi\, B^\mu_{\ \nu}\right).
+    -T^\sigma_{\ \mu\nu} u^\nu B^\mu_{\ \sigma} = -\left(\theta\, u^\nu\partial_\nu\ln\chi - u^\nu \partial_\mu\ln\chi\, B^\mu_{\ \nu}\right),
 \end{equation}
-Collecting the cross-terms between $\frac{1}{3}\theta h_{\mu\nu}$ and $K^\lambda_{\ \mu\nu}u_\lambda$ in $B_{\mu\nu}B^{\nu\mu}$, the quadratic contorsion invariants, and the divergence of $K^\lambda_{\ \mu\nu}u_\lambda u^\nu$ produces Eq.~\eqref{eq:t_mmt}:
+where the trace contribution $-\theta\,u^\nu\partial_\nu\ln\chi$ cancels the $+\theta\,u^\nu\partial_\nu\ln\chi$ cross-term from $B_{\mu\nu}B^{\nu\mu}$, while the residual $u^\nu\partial_\mu\ln\chi\, B^\mu_{\ \nu}$ combined with $\mathcal{T}_{\rm comp}$ (after writing $g_{\mu\nu} = h_{\mu\nu} - u_\mu u_\nu$ in the compressive expansion) yields the effective $\frac{2}{3}\theta\,u^\nu\partial_\nu\ln\chi + \nabla_\mu(h^{\mu\nu}\partial_\nu\ln\chi)$ terms in Eq.~\eqref{eq:t_mmt}:
 \begin{equation}
     \mathcal{T}_{\rm MMT} = \frac{2}{3}\theta\, u^\nu \partial_\nu \ln\chi + \frac{1}{2}(\partial_\mu\ln\chi)(\partial^\mu\ln\chi) - (u^\mu\partial_\mu\ln\chi)^2 + \nabla_\mu(h^{\mu\nu}\partial_\nu\ln\chi).
 \end{equation}
 Because $\partial_\mu \ln\chi$ and its proper-time derivative $u^\mu\partial_\mu\ln\chi$ can take either sign depending on cosmological epoch, $\mathcal{T}_{\rm MMT}$ is sign-indefinite in general.
 
-\bibliographystyle{elsarticle-num}
-\bibliography{references}
+\begin{thebibliography}{32}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{DiValentino2021}
+E.~Di~Valentino, et~al., In the realm of the Hubble tension -- a review of solutions, Classical and Quantum Gravity 38 (2021) 153001.
+
+\bibitem{Moresco2022}
+M.~Moresco, et~al., Unveiling the universe with emerging cosmological probes, Living Reviews in Relativity 25 (2022) 6.
+
+\bibitem{DESI2024}
+A.~G. Adame, et~al., DESI 2024 VI: Cosmological constraints from the measurements of baryon acoustic oscillations, arXiv preprint (2024) \href{http://arxiv.org/abs/2404.03002}{\path{arXiv:2404.03002}}.
+
+\bibitem{DESI2025_DR2}
+{DESI Collaboration}, M.~Abdul~Karim, et~al., DESI DR2 results II: Measurements of baryon acoustic oscillations and cosmological constraints, arXiv preprint (2025) \href{http://arxiv.org/abs/2503.14738}{\path{arXiv:2503.14738}}.
+
+\bibitem{Weinberg1989}
+S.~Weinberg, The cosmological constant problem, Reviews of Modern Physics 61 (1989) 1--23.
+
+\bibitem{Guendelman1999}
+E.~I. Guendelman, A.~B. Kaganovich, Scale invariance, new inflation, and decaying cosmological constant, Physical Review D 60 (1999) 065004.
+
+\bibitem{Sur2019}
+S.~Sur, Mimetic dark matter and the torsion of spacetime, Physical Review D 100 (2019) 084008.
+
+\bibitem{Sur2021}
+S.~Sur, Torsion as a dynamic degree of freedom of quantum gravity, Physical Review D 104 (2021) 064061.
+
+\bibitem{Hehl1976}
+F.~W. Hehl, et~al., General relativity with spin and torsion, Reviews of Modern Physics 48 (1976) 393--416.
+
+\bibitem{Hu2000}
+W.~Hu, R.~Barkana, A.~Gruzinov, Fuzzy cold dark matter: The wave properties of ultralight particles, Physical Review Letters 85 (2000) 1158--1161.
+
+\bibitem{Sikivie2009}
+P.~Sikivie, Q.~Yang, Bose-Einstein condensation of dark matter axions, Physical Review Letters 103 (2009) 111301.
+
+\bibitem{2603.19140}
+S.~Bahamonde, J.~G. Valcarcel, Black hole superradiance in Poincar\'e gauge theory, Physical Review D (2026) \href{http://arxiv.org/abs/2603.19140}{\path{arXiv:2603.19140}}.
+
+\bibitem{2511.15106}
+B.~Cvetkovi{\'c}, D.~Rakonjac, Near-horizon geometry with torsion: Kerr-AdS black hole, Physical Review D 113 (2026) \href{http://arxiv.org/abs/2511.15106}{\path{arXiv:2511.15106}}.
+
+\bibitem{Koivisto2026}
+T.~Koivisto, et~al., A Spin(4) gauge theory of space, time, gravitation, matter and dark matter, Class. Quantum Grav. (2026) \href{http://arxiv.org/abs/2507.00968}{\path{arXiv:2507.00968}}.
+
+\bibitem{2506.17535}
+I.~{\'A}lvarez-R{\'\i}os, C.~Tena-Contreras, F.~S. Guzm{\'a}n, Kinematic imprints of vortex-lines of BEC dark matter on baryonic matter, Physical Review D 111 (2025) 123039, \href{http://arxiv.org/abs/2506.17535}{\path{arXiv:2506.17535}}, \href{https://doi.org/10.1103/PhysRevD.111.123039}{\path{doi:10.1103/PhysRevD.111.123039}}.
+
+\bibitem{2603.18880}
+A.~Sivakumar, S.~Shukla, R.~Pandit, P.~K. Mishra, P.~Muruganandam, Vortex retention mediated turbulent transitions in self-gravitating bosonic and axionic condensates, Physical Review D (2026) \href{http://arxiv.org/abs/2603.18880}{\path{arXiv:2603.18880}}.
+
+\bibitem{Das2014}
+S.~Das, Quantum Raychaudhuri equation, Physical Review D 89~(8) (2014) 084068.
+
+\bibitem{KarSenGupta2007}
+S.~Kar, S.~SenGupta, The Raychaudhuri equations: A brief review, Pramana 69~(1) (2007) 49--76.
+
+\bibitem{Sola2018}
+J.~Sol\`a~Peracaula, J.~de~Cruz~P\'erez, A.~G\'omez-Valent, The ``$H_0$ tension'' in light of vacuum dynamics in the universe, European Physical Journal C 78 (2018) 701.
+
+\bibitem{Li2004}
+M.~Li, A model of holographic dark energy, Physics Letters B 603~(1-2) (2004) 1--5.
+
+\bibitem{Wang2017}
+S.~Wang, Y.~Wang, M.~Li, Holographic dark energy models: A review, Physics Reports 696 (2017) 1--57.
+
+\bibitem{Planck2020}
+N.~Aghanim, et~al., Planck 2018 results. VI. Cosmological parameters, A\&A 641 (2020) A6.
+
+\bibitem{Chen2019}
+L.~Chen, Q.-G. Huang, K.~Wang, Distance priors from Planck final release, Journal of Cosmology and Astroparticle Physics 2019~(02) (2019) 028.
+
+\bibitem{Alam2021}
+S.~Alam, et~al., Completed SDSS-IV extended baryon oscillation spectroscopic survey: Cosmological implications from two decades of spectroscopic surveys at the Apache Point Observatory, Physical Review D 103~(8) (2021) 083533.
+
+\bibitem{Brout2022}
+D.~Brout, et~al., The Pantheon+ analysis: Cosmological constraints, The Astrophysical Journal 938~(2) (2022) 110.
+
+\bibitem{Vincenzi2024}
+M.~Vincenzi, et~al., The Dark Energy Survey supernova program: Cosmological analysis and systematic uncertainties, The Astrophysical Journal 975~(1) (2024) 86, \href{http://arxiv.org/abs/2401.02945}{\path{arXiv:2401.02945}}.
+
+\bibitem{Rubin2025}
+D.~Rubin, et~al., Union3: Cosmological constraints with Union3 supernovae and DESI BAO, The Astrophysical Journal (2025) \href{http://arxiv.org/abs/2311.12098}{\path{arXiv:2311.12098}}.
+
+\bibitem{Foreman-Mackey2013}
+D.~Foreman-Mackey, D.~W. Hogg, D.~Lang, J.~Goodman, \texttt{emcee}: The MCMC Hammer, Publications of the Astronomical Society of the Pacific 125~(925) (2013) 306--312, \href{https://doi.org/10.1086/670067}{\path{doi:10.1086/670067}}.
+
+\bibitem{Wright2025}
+A.~H. Wright, et~al., KiDS-Legacy: Cosmological constraints from cosmic shear with the complete Kilo-Degree Survey, Astronomy \& Astrophysics 703 (2025) A158.
+
+\bibitem{GW170817_2017}
+B.~P. Abbott, et~al., Gravitational waves and gamma-rays from a binary neutron star merger: GW170817 and GRB 170817A, ApJL 848 (2017) L13.
+
+\bibitem{Monitor2017}
+B.~P. Abbott, et~al., Multi-messenger observations of a binary neutron star merger, ApJL 848 (2017) L12.
+
+\bibitem{FermiLAT2009}
+A.~A. Abdo, et~al., A limit on the variation of the speed of light arising from quantum gravity effects, Nature 462 (2009) 331--334.
+
+\bibitem{Lewis2000}
+A.~Lewis, A.~Challinor, A.~Lasenby, Efficient computation of CMB anisotropies in closed FRW models, The Astrophysical Journal 538~(2) (2000) 473--476, \href{https://arxiv.org/abs/astro-ph/9911177}{\path{arXiv:astro-ph/9911177}}.
+
+\bibitem{capozziello2025_251021976}
+S.~Capozziello, H.~Chaudhary, G.~Mustafa, S.~K.~J. Pacif, Evidence of dynamical dark energy found via the DESI DR2 Lyman-$\alpha$ forest, Astronomy \& Astrophysics 709 (2026) A258, \href{https://arxiv.org/abs/2510.21976}{\path{arXiv:2510.21976}}.
+
+\bibitem{zhang2025_251207281}
+Z.~Zhang, T.~Xu, Y.~Chen, Dynamical Dark Energy and the Unresolved Hubble Tension: Multi-model Constraints from DESI 2025 and Other Probes, The Astrophysical Journal 999 (2026) 248, \href{https://arxiv.org/abs/2512.07281}{\path{arXiv:2512.07281}}.
+
+\bibitem{li2025_251122512}
+T.-N. Li, G.-H. Du, S.-H. Zhou, Y.-H. Li, J.-F. Zhang, et~al., Robust evidence for dynamical dark energy in light of DESI DR2 and joint ACT, SPT, and Planck data, Physics of the Dark Universe 52 (2026) 102254, \href{https://arxiv.org/abs/2511.22512}{\path{arXiv:2511.22512}}.
+
+\bibitem{wang2026_260910567}
+P.~Wang, P.~Wang, J.~Zhang, Study of dynamical dark energy using DESI DR2 BAO, CMB, and Type Ia Supernovae data (2026) \href{https://arxiv.org/abs/2609.10567}{\path{arXiv:2609.10567}}.
+
+\bibitem{wang2025_250415222}
+D.~Wang, D.~Mota, Did DESI DR2 truly reveal dynamical dark energy? (2025) \href{https://arxiv.org/abs/2504.15222}{\path{arXiv:2504.15222}}.
+
+\bibitem{Amendola2026}
+L.~Amendola, I.~Ayuso, A.~Chakraborty, J.~Rubio, S.~Das, Nonlocal gravity, restricted CPL dynamics and DESI constraints, Physics of the Dark Universe 54 (2026) 102520, \href{https://doi.org/10.1016/j.dark.2026.102520}{\path{doi:10.1016/j.dark.2026.102520}}.
+
+\bibitem{deCruzPerez2026}
+J.~de~Cruz~P\'erez, D.~Jaramillo-Garrido, A.~L. Maroto, P.~Mart\'in-Moruno, The silent dark sector: A field-theory approach to unified dark fluids with vanishing speed of sound, Physics of the Dark Universe 54 (2026) 102512, \href{https://doi.org/10.1016/j.dark.2026.102512}{\path{doi:10.1016/j.dark.2026.102512}}.
+
+\bibitem{Cruz2026_GSL}
+M.~H. Cruz, M.~Cruz, J.~Saavedra, E.~N. Saridakis, The generalized second law as a thermodynamic selection criterion for dynamical dark energy, Physics of the Dark Universe 54 (2026) 102475, \href{https://doi.org/10.1016/j.dark.2026.102475}{\path{doi:10.1016/j.dark.2026.102475}}.
+
+\bibitem{BouhmadiLopez2026_3form}
+M.~Bouhmadi-L\'opez, H.-W. Chiang, C.~G. Boiza, J.~Ortega~del~R\'io, T.~J. Broadhurst, P.~Chen, Three-form dark energy: Constraints and multi-probe comparison with $\Lambda$CDM, Physics of the Dark Universe 54 (2026) 102509, \href{https://doi.org/10.1016/j.dark.2026.102509}{\path{doi:10.1016/j.dark.2026.102509}}.
+
+\end{thebibliography}
 
 \end{document}

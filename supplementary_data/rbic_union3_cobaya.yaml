@@ -1,0 +1,42 @@
+### Cobaya Exact RBIC + Planck 2018 + DESI DR2 + Union3
+theory:
+  rbic_camb_theory.RBICCAMB:
+    extra_args:
+      lens_potential_accuracy: 1
+      dark_energy_model: ppf
+
+params:
+  H0: {prior: {min: 60, max: 80}, ref: {dist: norm, loc: 67.78, scale: 0.4}, proposal: 0.25, latex: H_0}
+  ombh2: {prior: {min: 0.019, max: 0.025}, ref: {dist: norm, loc: 0.02258, scale: 0.00015}, proposal: 0.0001, latex: \Omega_b h^2}
+  omch2: {prior: {min: 0.08, max: 0.16}, ref: {dist: norm, loc: 0.1172, scale: 0.0008}, proposal: 0.0006, latex: \Omega_c h^2}
+  tau: {prior: {min: 0.02, max: 0.12}, ref: {dist: norm, loc: 0.063, scale: 0.008}, proposal: 0.004, latex: \tau}
+  logA: {prior: {min: 2.5, max: 3.5}, ref: {dist: norm, loc: 3.057, scale: 0.015}, proposal: 0.01, drop: true, latex: "\\log(10^{10} A_s)"}
+  As: {value: "lambda logA: 1e-10*np.exp(logA)", latex: A_s}
+  ns: {prior: {min: 0.9, max: 1.0}, ref: {dist: norm, loc: 0.972, scale: 0.004}, proposal: 0.002, latex: n_s}
+  gamma_T: {prior: {min: 0.0, max: 2.0}, ref: {dist: norm, loc: 0.06, scale: 0.04}, proposal: 0.02, latex: \gamma_T}
+  xi_RB: {prior: {min: 0.0, max: 2.0}, ref: {dist: norm, loc: 0.10, scale: 0.06}, proposal: 0.03, latex: '\xi_{\rm RB}'}
+  sigma8: {latex: \sigma_8}
+  S8: {derived: "lambda sigma8, omegam: sigma8 * np.sqrt(omegam / 0.3)", latex: S_8}
+  rdrag: {latex: 'r_\mathrm{drag}'}
+  omegal: {latex: \Omega_\Lambda}
+  omegam: {latex: \Omega_m}
+
+likelihood:
+  planck_2018_lowl.TT:
+  planck_2018_lowl.EE:
+  planck_2018_highl_plik.TTTEEE_lite_native:
+  planck_2018_lensing.native:
+  bao.desi_dr2:
+  sn.union3:
+
+sampler:
+  mcmc:
+    burn_in: 200
+    max_tries: 10000
+    Rminus1_stop: 0.03
+    Rminus1_cl_stop: 0.2
+    max_samples: 25000
+    output_every: 60s
+
+output: D:\research\RBIC_Perturbations\chains\rbic_exact_union3
+packages_path: D:\research\cobaya_packages

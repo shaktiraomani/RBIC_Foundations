@@ -1,0 +1,16 @@
+{
+  "n_planck_draws": 400,
+  "best_inv_kstar": 0.9500000000000001,
+  "best_kstar_hMpc": 1.0526315789473684,
+  "inv_kstar_q50": 0.9149755280964522,
+  "inv_kstar_err_plus": 0.5223032339679232,
+  "inv_kstar_err_minus": 0.5100729520063008,
+  "inv_kstar_q95": 1.7981333260614207,
+  "kstar_95_lower_hMpc": 0.5561322875820177,
+  "S8_BEC_q50": 0.8107389221704946,
+  "S8_BEC_err_plus": 0.01251705153545557,
+  "S8_BEC_err_minus": 0.01664626007248482,
+  "chi2_KiDS_CDM_marginalized": 3.9050092742333677,
+  "chi2_KiDS_best_marginalized": 1.8825888452663797,
+  "dchi2_KiDS": -2.022420428966988
+}

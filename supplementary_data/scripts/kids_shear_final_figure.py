@@ -32,7 +32,7 @@ import matplotlib.pyplot as plt
 import matplotlib.gridspec as gridspec
 import os, shutil
 
-SCRATCH = r"C:\Users\dell pc\.gemini\antigravity\brain\41eae9ac-a897-4b16-8eaf-aee5c21d3a3c\scratch"
+SCRATCH = r"D:\research\RBIC_Overleaf_Uploads\RBIC_Foundations_PDU_R2\supplementary_data"
 d = np.load(os.path.join(SCRATCH, "kids_legacy_summary.npz"))
 z_edges = d["z_edges"]
 z_mids  = 0.5 * (z_edges[:-1] + z_edges[1:])
@@ -187,11 +187,12 @@ S8_vals = {
     'DES Y3\n(2022)':          (0.776, 0.017),
     'HSC Y3\n(2023)':          (0.769, 0.031),
     'KiDS-Legacy\nDR5 (2025)': (0.815, 0.018),
+    'RBIC + Jeans\n(Joint DR5)': (0.811, 0.015),
+    'RBIC (linear)\n(Planck+DESI)': (0.829, 0.010),
     'Planck 2018\nCMB':        (0.832, 0.013),
-    'RBIC\n(this work)':       (0.832, 0.013),
 }
-colors = ['#58a6ff', '#f78166', '#d2a8ff', '#3fb950', '#ffa657', '#3fb950']
-markers = ['s', 's', 's', 's', '*', 'D']
+colors = ['#58a6ff', '#f78166', '#d2a8ff', '#3fb950', '#3fb950', '#79c0ff', '#ffa657']
+markers = ['s', 's', 's', 's', 'D', 'o', '*']
 ypos = list(range(len(S8_vals)))
 
 for i, ((label, (val, err)), col, mk) in enumerate(zip(S8_vals.items(), colors, markers)):
@@ -220,7 +221,7 @@ ax2.text(0.02, 0.03, info_text, transform=ax2.transAxes, fontsize=9.5,
          bbox=dict(boxstyle='round', fc='#0d1117', ec='#3fb950', alpha=0.9))
 
 plt.tight_layout(pad=1.5)
-OUT = r"D:\research\RBIC_Overleaf_Uploads\RBIC_Foundations_arXiv\kids_shear_variance.png"
+OUT = r"D:\research\RBIC_Overleaf_Uploads\RBIC_Foundations_PDU_R2\kids_shear_variance.png"
 plt.savefig(OUT, dpi=180, bbox_inches='tight', facecolor='#0d1117')
 print(f"Saved {OUT}")
 plt.close()
